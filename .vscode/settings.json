@@ -1,0 +1,54 @@
+{
+    "vscode_custom_css.imports": [],
+    "files.autoSave": "afterDelay",
+    "material-icon-theme.activeIconPack": "nest",
+    "WillLuke.nextjs.addTypesOnSave": true,
+    "WillLuke.nextjs.hasPrompted": true,
+    "workbench.colorTheme": "Tomorrow Night Blue",
+    "workbench.colorCustomizations": {
+        // Background colors
+        "editor.background": "#160000", // Dark abyss background
+        "sideBar.background": "#0d1117", // Dark side bar background
+        "tab.activeBackground": "#161b22", // Active tab similar to abyss
+        "tab.inactiveBackground": "#0d1117", // Inactive tab matching editor background
+        "activityBar.background": "#0d1117", // Dark abyss activity bar
+        "statusBar.background": "#410534", // Dark abyss status bar
+        //--- Text colors
+        // "editor.foreground": "#c9d1d9", // Light text color, good contrast, allows glow
+        "editorLineNumber.foreground": "#8b949e", // Subtle line numbers
+        "tab.activeForeground": "#c9d1d9", // Light text for active tabs
+        "tab.inactiveForeground": "#8b949e", // Muted text for inactive tabs
+        // Cursor and selection
+        "editorCursor.foreground": "#58a6ff", // Abyss blue cursor
+        "editor.selectionBackground": "#264f78", // Abyss blue for selected text
+        // Borders and highlights
+        "tab.border": "#161b22", // Remove the border between tabs
+        "activityBar.border": "#0034944b", // Match activity bar to theme
+        "statusBar.border": "#161b22", // Match status bar to theme
+        // Scrollbars
+        "scrollbarSlider.background": "#484f58", // Subtle scrollbar
+        "scrollbarSlider.hoverBackground": "#6e7681", // Highlighted on hover
+        // Minimap
+        "minimap.background": "#0d170f", // Dark background for the minimap
+        "minimap.selectionHighlight": "#264f78b6", // Highlight selections in minimap
+        // Custom tab tints for client-side and server-side files (matching your glow CSS)
+        // "tab.activeBackground[title$='**/*controller.ts']": "#c9d1d9", // Light blue tint
+        //"tab.activeBackground[title$='.module.ts']": "rgba(149, 0, 0, 0.3)", // Light red tint
+    },
+    "workbench.editor.closeEmptyGroups": false,
+    "workbench.editor.centeredLayoutAutoResize": false,
+    "editor.cursorSmoothCaretAnimation": "off",
+    "animations.Active": "Scale",
+    "animations.Tabs": "Scale",
+    "animations.Scrolling": "None",
+    "workbench.iconTheme": "vs-seti",
+    "material-icon-theme.enableLogging": true,
+    "liveServer.settings.multiRootWorkspaceName": "tragic-games-backend-microservices",
+    "typescript.tsdk": "Use VS Code's version",
+    "editor.formatOnSave": true,
+    "yaml.schemas": {},
+    "scm.compactFolders": false,
+    "animations.CursorAnimation": true,
+    "animations.UseCursorColorForCursorAnimation": true,
+    "better-comments.highlightPlainText": true
+}
